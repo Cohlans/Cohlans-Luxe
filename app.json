@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Cohlans Shopping",
+    "slug": "cohlans-shopping",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#150F22",
+    "ios": { "bundleIdentifier": "com.cohlans.shopping", "supportsTablet": true },
+    "android": { "package": "com.cohlans.shopping" },
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}
